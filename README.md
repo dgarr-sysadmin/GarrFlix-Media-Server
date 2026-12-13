@@ -166,6 +166,28 @@ Restarted the Linux environment and successfully accessed GarrFlix through the c
 - HTTPS configuration
 - Resource utilization monitoring
 
+
+
+## Technical Evidence
+
+### GarrFlix Application Dashboard
+
+Successful browser access to the self-hosted Jellyfin media server.
+
+![GarrFlix Dashboard](garrflix-dashboard.png)
+
+### TCP Port Validation
+
+Verified that TCP port 8096 is listening following container recovery.
+
+![TCP Port Validation](tcp-port-validation.png)
+
+### Automated Service Startup
+
+Verified that the Podman restart service is enabled and successfully executed following system startup with an exit status of 0/SUCCESS.
+
+![Systemd Startup Validation](systemd-startup.png)
+
 ## Author
 
 Derrick Garr
