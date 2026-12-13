@@ -1,4 +1,6 @@
 
+![GarrFlix Linux Media Server](garrflix-banner.png)
+
 # GarrFlix | Linux Media Server
 
 ## Project Overview
